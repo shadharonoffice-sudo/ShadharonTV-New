@@ -26,7 +26,7 @@ window.DATA = {
     
       
       /* ----------------Session 3 Playlist ------------------*/
-    { id: 's3',       title: 'Lyrics&Tune: Akash Jowardar',  type: 'video',  more: '#s3',       items: [
+    { id: 's3',       title: 'Akash Jowardar',  type: 'video',  more: '#s3',       items: [
        { name: 'Akash Joarddar',  desc: 'Lyricist & Tune', img: '', yt: 'https://youtu.be/IQIUn7vrfOA?si=2GMiOzPivN_WQD0M', src: '' },
        { name: 'Akash Joarddar',  desc: 'Lyricist & Tune', img: '', yt: 'https://youtu.be/0pFxN5_8-Os?si=3A6MDCu4Xvi891nc', src: '' },
        { name: 'Akash Joarddar',  desc: 'Lyricist & Tune', img: '', yt: 'https://youtu.be/oHQVgssu2Ko?si=dPd3RzCbH025SjeQ', src: '' },
