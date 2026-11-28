@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playlist | Shadharon TV</title>
+<meta name="description" content="Shadharon TV Playlist: সব গান একসাথে শুনুন ও দেখুন।">
+<!-- ফন্ট: হোম পেজের মতোই -->
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+<!-- হেডার, মেনু ও নিচের বার: সব পেজের মতো একই ফাইল -->
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/playlist.css">
+<link rel="icon" type="image/png" href="images/favicon/favicon.png">
+</head>
+<body>
+
+<!-- ওপরের বড় ব্যানার: Playlist-এর বড় কভার, নাম, গানের সংখ্যা (playlist.js ভরে দেয়) -->
+<header class="plh" id="plh" hidden>
+ <div class="bg" id="plbg"></div>
+ <div class="wrap in">
+  <div class="cover" id="plcover"></div>
+  <div class="meta">
+   <span class="tag">PLAYLIST</span>
+   <h1 id="pltitle"></h1>
+   <p class="own" id="plown"></p>
+   <p class="num" id="plnum"></p>
+   <div class="acts">
+    <button class="btn pri" id="plplay" type="button">▶ সব গান চালান</button>
+    <a class="btn alt" href="index.html#top-play">← সব Playlist</a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<!-- Playlist না পেলে বা ত্রুটি হলে এই বার্তা -->
+<div class="wrap" id="plerr" hidden>
+ <div class="err">
+  <h1 id="plerrh">Playlist পাওয়া যায়নি</h1>
+  <p id="plerrp"></p>
+  <a class="btn pri" href="index.html#top-play">← হোম পেজে ফিরুন</a>
+ </div>
+</div>
+
+<!-- প্লেয়ার (বামে) ও গানের তালিকা (ডানে) -->
+<main class="wrap pm" id="plmain" hidden>
+ <section class="stage" aria-label="প্লেয়ার">
+  <div class="pbox" id="pbox"></div>
+  <div class="now">
+   <small>এখন চলছে <b id="nopos"></b></small>
+   <h2 id="notitle"></h2>
+   <p id="noown"></p>
+   <label class="auto"><input type="checkbox" id="autonext" checked> শেষ হলে নিজে পরের গান চলবে</label>
+  </div>
+ </section>
+
+ <section class="lst" aria-label="গানের তালিকা">
+  <div class="lh">
+   <h2>সব গান <span id="lcount"></span></h2>
+   <input type="search" id="lq" placeholder="এই Playlist-এ গান খুঁজুন..." aria-label="গান খুঁজুন">
+  </div>
+  <div class="songs" id="songs"></div>
+  <p class="none" id="lnone" hidden>কোনো গান পাওয়া যায়নি।</p>
+ </section>
+</main>
+
+<footer>© International Entertainment Shadharon Tv. 2026, All Rights Reserved</footer>
+
+<!-- স্ক্রিপ্ট: config → header → data → yt → playlist (ক্রম বদলাবেন না) -->
+<script src="js/config.js"></script>
+<script src="js/header.js"></script>
+<script src="js/data.js"></script>
+<script src="js/yt.js"></script>
+<script src="js/playlist.js"></script>
+</body>
+</html>

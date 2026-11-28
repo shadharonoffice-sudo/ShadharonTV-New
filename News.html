@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>সংবাদ | SHADHARON TV — সত্যের পথে নির্ভীক সংবাদ</title>
+<meta name="description" content="জাতীয়, আন্তর্জাতিক, রাজনীতি, খেলা, বিনোদনসহ সর্বশেষ সংবাদ পড়ুন সাধারণ টিভিতে।">
+<link rel="canonical" href="https://shadharontv.com/News.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shadharon TV">
+<meta property="og:title" content="সংবাদ | SHADHARON TV">
+<meta property="og:description" content="সত্যের পথে নির্ভীক সংবাদ — জাতীয়, আন্তর্জাতিক, খেলা, বিনোদন।">
+<meta property="og:image" content="https://shadharontv.com/images/site/logo.webp">
+<link rel="icon" href="images/site/logo.webp">
+<meta name="monetag" content="b5bc2bb1d4b7aa97d149bf41b3f6e675">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/newsbase.css">
+<link rel="stylesheet" href="css/news.css">
+</head>
+<body>
+
+<div class="topstrip"><div class="container">
+  <div><span class="live-dot"></span><span id="dateClock">সময় লোড হচ্ছে...</span></div>
+  <div class="tag">SHADHARON TV | সত্যের সন্ধানে নির্ভীক সংবাদ</div>
+</div></div>
+
+<header class="nh"><div class="nh-in">
+  <a class="nh-brand" href="News.html"><img src="images/site/logo.webp" alt="" width="42" height="42"><b>SHADHARON <i>TV</i></b></a>
+  <nav class="nh-links"><a href="index.html">হোম</a><a href="News.html" class="on">সংবাদ</a><a href="registration.html">রেজিস্ট্রেশন</a></nav>
+  <button class="live-btn" onclick="openTV()"><span class="live-dot"></span>LIVE TV</button>
+</div></header>
+
+<div class="catbar"><div class="container">
+  <div class="chips" id="catBar"></div>
+  <form class="search" id="searchForm" role="search"><input id="q" type="search" placeholder="সংবাদ খুঁজুন..." aria-label="সংবাদ খুঁজুন"></form>
+</div></div>
+
+<div class="ticker"><div class="container tk">
+  <span class="tk-label">শীর্ষ সংবাদ</span>
+  <div class="tk-track"><div class="tk-move" id="tickerText">সাধারণ টিভিতে আপনাকে স্বাগতম...</div></div>
+</div></div>
+
+<main class="container">
+  <section class="hero">
+    <div id="heroMain"><div class="sk" style="min-height:420px"></div></div>
+    <div class="hero-side" id="heroSide"><div class="sk" style="min-height:96px"></div><div class="sk" style="min-height:96px"></div><div class="sk" style="min-height:96px"></div></div>
+  </section>
+  <h2 class="sec-title" id="gridTitle">সংবাদ আপডেট</h2>
+  <div class="grid" id="mainGrid"><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
+  <div class="more-wrap"><button class="more-btn" id="moreBtn" onclick="showMore()" style="display:none">আরও সংবাদ দেখুন ↓</button></div>
+</main>
+
+<!-- লাইভ টিভি -->
+<div id="tvPortal">
+  <div class="tv-header"><h2>📺 সরাসরি টিভি গ্যালারি</h2><button class="tv-close" onclick="closeTV()">বন্ধ করুন ✖</button></div>
+  <div class="tv-player-area">
+    <video id="tv-player" class="video-js vjs-big-play-centered vjs-16-9" controls preload="none" width="100%"><p class="vjs-no-js">To view this video please enable JavaScript.</p></video>
+  </div>
+  <div class="tv-search-box"><input type="text" id="tvSearch" placeholder="চ্যানেলের নাম লিখে খুঁজুন (যেমন: Somoy, BTV)..." onkeyup="filterTV()"></div>
+  <div class="tv-grid" id="tvList"></div>
+</div>
+
+<!-- অ্যাডমিন: কিবোর্ডে A চাপলে আসবে -->
+<div id="adminPanel"><div class="admin-box">
+  <h3>নতুন সংবাদ যোগ করুন</h3>
+  <input type="password" id="ghToken" placeholder="GitHub API Token" autocomplete="off">
+  <input type="password" id="imgbbKey" placeholder="ImgBB Key (ছবি আপলোডের জন্য)" autocomplete="off">
+  <input type="text" id="postTit" placeholder="সংবাদের শিরোনাম">
+  <select id="postCat"></select>
+  <textarea id="postBod" placeholder="সংবাদের বিস্তারিত..." rows="5"></textarea>
+  <input type="file" accept="image/*" onchange="uploadToImgBB(this)" style="margin-bottom:15px">
+  <input type="hidden" id="finalImg">
+  <button class="pub" onclick="submitNews()" id="subBtn">পাবলিশ করুন</button>
+  <button class="cls" onclick="document.getElementById('adminPanel').style.display='none'">বন্ধ করুন</button>
+</div></div>
+
+<footer class="nf"><div class="container">
+  <h3>SHADHARON <i>TV</i></h3><p>সত্যের সন্ধানে নির্ভীক সংবাদ</p>
+  <div class="nf-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms</a></div>
+  <small>© ২০২৬ সাধারণ টিভি | সর্বস্বত্ব সংরক্ষিত</small>
+</div></footer>
+
+<script src="js/slug.js"></script>
+<script src="js/news.js"></script>
+</body>
+</html>
