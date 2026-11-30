@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | সাধারণ টিভি</title>
+    <meta name="description" content="সাধারণ টিভি (Shadharon TV) একটি অনলাইন নিউজ পোর্টাল ও মিডিয়া প্ল্যাটফর্ম। সংবাদ ও "গানে গানে সেরা এশিয়া" রিয়ালিটি শো সম্পর্কে জানুন।">
+    <link rel="canonical" href="https://shadharontv.com/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Shadharon TV">
+    <meta property="og:title" content="আমাদের সম্পর্কে | সাধারণ টিভি (Shadharon TV)">
+    <meta property="og:description" content="সাধারণ টিভি (Shadharon TV) একটি অনলাইন নিউজ পোর্টাল ও মিডিয়া প্ল্যাটফর্ম। সংবাদ ও "গানে গানে সেরা এশিয়া" রিয়ালিটি শো সম্পর্কে জানুন।">
+    <meta property="og:url" content="https://shadharontv.com/about.html">
+    <meta property="og:image" content="https://shadharontv.com/images/site/logo.webp">
+    <link rel="icon" type="image/png" href="images/favicon/favicon.png">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@800&display=swap');
+
+        :root {
+            --primary: #ff0055;
+            --secondary: #00ffcc;
+            --accent: #8000ff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background: #030806;
+            color: #fff;
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        .bg-glow {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(255, 0, 85, 0.12), transparent 40%),
+                radial-gradient(circle at 90% 60%, rgba(0, 255, 204, 0.08), transparent 40%);
+            z-index: -1;
+        }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 60px 20px; }
+
+        /* হেডার */
+        .about-header { text-align: center; margin-bottom: 30px; animation: fadeInDown 1s ease; }
+        .about-header h1 { 
+            font-size: 2.8rem; font-weight: 700;
+            background: linear-gradient(45deg, #e91e63, var(--secondary));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 12px;
+        }
+        .divider { width: 50px; height: 3px; background: #ff0055; margin: 0 auto 20px auto; border-radius: 10px; }
+        .subtitle { font-size: 16px; color: #e0e0e0; font-weight: 500; }
+
+        /* ফটো সেকশন */
+        .single-photo-section {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeInDown 1.2s ease;
+        }
+
+        .big-photo-box {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto 20px auto;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid rgba(0, 255, 204, 0.3);
+            box-shadow: 0 10px 30px rgba(0, 255, 204, 0.15);
+            background: #111;
+        }
+
+        .big-photo-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* নাম ও পদবি সেন্টারে আনার ফিক্স */
+        .photo-caption {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .photo-caption h2 {
+            display: block !important;
+            text-align: center !important;
+            font-size: 30px;
+            color: #ffffff;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .photo-caption span {
+            color: var(--secondary);
+            font-size: 18px;
+            font-weight: 600;
+            display: block;
+            text-align: center;
+        }
+
+        /* গ্লাস কার্ড */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03); 
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.08); 
+            border-radius: 20px;
+            padding: 35px; margin-bottom: 30px; 
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover { transform: translateY(-3px); border-color: rgba(0, 255, 204, 0.3); }
+
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 30px; }
+
+        h2 { color: var(--secondary); margin-bottom: 15px; font-size: 22px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+        p { color: #b3b3b3; font-size: 15px; line-height: 1.8; margin-bottom: 12px; }
+
+        /* ফিচার বক্স */
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 20px; }
+        .feature-box {
+            background: rgba(255, 255, 255, 0.03); padding: 25px 20px; border-radius: 16px;
+            text-align: center; border: 1px solid rgba(255, 255, 255, 0.05); transition: 0.3s;
+        }
+        .feature-box:hover { border-color: var(--secondary); }
+        .feature-box i { font-size: 28px; color: var(--secondary); display: block; margin-bottom: 12px; }
+        .feature-box h3 { font-size: 17px; color: #fff; font-weight: 600; }
+
+        /* বাটন */
+        .btn-home {
+            display: inline-block; padding: 14px 35px; background: linear-gradient(45deg, var(--primary), var(--accent));
+            color: #fff; text-decoration: none; border-radius: 50px; font-weight: 600;
+            margin-top: 30px; transition: 0.4s; box-shadow: 0 10px 20px rgba(255, 0, 85, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 0, 85, 0.4); } 70% { box-shadow: 0 0 0 15px rgba(255, 0, 85, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 0, 85, 0); } }
+
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .about-header h1 { font-size: 2.2rem; }
+        }
+    </style>
+    <link rel="stylesheet" href="css/header.css">
+    <script src="js/config.js"></script>
+    <script src="js/header.js" defer></script>
+<script src="js/analytics.js"></script>
+<script src="js/ads.js" data-noads defer></script>
+</head>
+<body>
+
+<div class="bg-glow"></div>
+
+<div class="container">
+    <!-- হেডার -->
+    <header class="about-header">
+        <h1>আমাদের সম্পর্কে</h1>
+        <div class="divider"></div>
+        <p class="subtitle">সাধারণ টিভি: সত্য ও বস্তুনিষ্ঠ সংবাদ এবং বিনোদনের বিস্তৃত মাধ্যম</p>
+    </header>
+
+    <!-- ফটো এবং সেন্টারে নাম সেকশন -->
+    <div class="single-photo-section">
+        <div class="big-photo-box">
+            <img src="images/site/akash.webp" width="640" height="640" loading="lazy" decoding="async" alt="আকাশ জোয়ার্দ্দার">
+        </div>
+        <div class="photo-caption">
+            <h2>আকাশ জোয়ার্দ্দার</h2>
+            <span>চেয়ারম্যান — সাধারণ টিভি</span>
+        </div>
+    </div>
+
+    <!-- আমাদের যাত্রা -->
+    <div class="glass-card">
+        <h2>🎵 আমাদের যাত্রা ও সংবাদ পরিবেশনা</h2>
+        <p><strong>"সাধারণ টিভি (Shadharon TV)"</strong> একটি আধুনিক অনলাইন নিউজ পোর্টাল ও মিডিয়া প্ল্যাটফর্ম। আমরা জাতীয়, আন্তর্জাতিক, রাজনীতি, খেলাধুলা ও প্রযুক্তির বস্তুনিষ্ঠ খবর দ্রুত ও সঠিকভাবে পাঠকের কাছে পৌঁছাতে প্রতিশ্রুতিবদ্ধ।</p>
+        <p>সংবাদ পরিবেশনার পাশাপাশি দক্ষিণ এশিয়ার অন্যতম জনপ্রিয় বাংলা গানের রিয়ালিটি শো <strong>"গানে গানে সেরা এশিয়া"</strong> আমাদের একটি বিশেষ আয়োজন। আমাদের মূল লক্ষ্য দেশ থেকে প্রবাস—সবখানে লুকিয়ে থাকা প্রতিভাকে আলোর মুখ দেখানো এবং পাঠকদের নির্ভরযোগ্য সংবাদ পরিবেশন করা।</p>
+    </div>
+
+    <!-- লক্ষ্য ও বৈশিষ্ট্য -->
+    <div class="about-grid">
+        <div class="glass-card">
+            <h2>🎯 আমাদের লক্ষ্য</h2>
+            <p>আমাদের লক্ষ্য বস্তুনিষ্ঠ ও নিরপেক্ষ সংবাদ প্রকাশ করা এবং শুদ্ধ সংস্কৃতি চর্চাকে উৎসাহিত করা। সাধারণ মানুষ যাতে সবসময় সঠিক তথ্য পায় এবং নতুন প্রজন্মের শিল্পীরা জাতীয় ও আন্তর্জাতিক স্তরে পরিচিতি পায়, সে লক্ষ্যে আমরা কাজ করছি।</p>
+        </div>
+        <div class="glass-card">
+            <h2>🌟 আমাদের বৈশিষ্ট্য</h2>
+            <p>আমরা গুজবের বিরুদ্ধে নিরপেক্ষ সংবাদ প্রচার নিশ্চিত করি। এছাড়া রিয়ালিটি শো-এর প্রতিযোগীদের কণ্ঠশৈলী উন্নত করার জন্য প্রফেশনাল গ্রুমিং এবং অভিজ্ঞ শিল্পীদের মাধ্যমে সার্বিক দিকনির্দেশনা প্রদান করে থাকি।</p>
+        </div>
+    </div>
+
+    <!-- ফিচার সেকশন -->
+    <div class="feature-grid">
+        <div class="feature-box">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <h3>১০০% স্বচ্ছতা</h3>
+            <p style="font-size: 12px; margin-top: 5px;">সঠিক বিচার প্রক্রিয়ার নিশ্চয়তা</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-tv"></i>
+            <h3>টিভি সম্প্রচার</h3>
+            <p style="font-size: 12px; margin-top: 5px;">আমাদের চ্যানেলে আপনার গান দেখার সুযোগ</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-globe"></i>
+            <h3>প্রবাসীদের সুযোগ</h3>
+            <p style="font-size: 12px; margin-top: 5px;">বিশ্বের যেকোনো প্রান্ত থেকে অংশগ্রহণ</p>
+        </div>
+    </div>
+
+    <!-- চেয়ারম্যানের বার্তা -->
+    <div class="glass-card" style="margin-top: 40px; border-left: 4px solid var(--secondary);">
+        <h2>✉️ চেয়ারম্যানের বার্তা</h2>
+        <p><i>সংস্কৃতি, সঙ্গীত এবং মানবিক অনুভূতির যে অবিচ্ছেদ্য বন্ধন আমাদের সমাজকে আলোকিত করে, তার অন্তরালে লুকিয়ে আছে অসংখ্য অজানা প্রতিভা—যাদের কণ্ঠে আছে আবেগ, সুরে আছে স্বপ্ন, অথচ সুযোগের অভাবে তারা থেকে যায় অদেখা, অশ্রুত এবং অবহেলিত।</i></p>
+        <p><i>“সাধারণ টিভি” সেই নীরব প্রতিভাদের কণ্ঠস্বর হয়ে উঠতে চায়। আমরা বিশ্বাস করি, প্রকৃত শিল্প কখনো সীমাবদ্ধ নয়—তা ছড়িয়ে পড়ার জন্য প্রয়োজন সঠিক মঞ্চ, আন্তরিক উদ্যোগ এবং সাহসী এক পদক্ষেপ। আমাদের লক্ষ্য সেইসব শিল্পীদের সামনে নিয়ে আসা, যারা গানকে ভালোবাসে, সঙ্গীতকে হৃদয়ে ধারণ করে, কিন্তু সমাজের মূলধারায় নিজেদের প্রকাশের সুযোগ পায় না।</i></p>
+        <p><i>এই বিশ্বাস ও দায়বদ্ধতা থেকেই আমরা সূচনা করেছি “গানে গানে সেরা এশিয়া”—একটি প্ল্যাটফর্ম, যেখানে প্রতিটি নতুন কণ্ঠ, প্রতিটি অজানা শিল্পী পাবে নিজেকে তুলে ধরার সুযোগ। এখানে প্রতিভাই একমাত্র পরিচয়, আর সৃজনশীলতাই একমাত্র মানদণ্ড।</i></p>
+        <p><i>আমরা দৃঢ়ভাবে প্রত্যয়ী যে, আজকের অবহেলিত শিল্পীরাই আগামী দিনের আলোকিত নক্ষত্র। তাদের পাশে দাঁড়ানো, তাদের স্বপ্নকে বাস্তবে রূপ দিতে সহায়তা করা এবং বিশ্ব দরবারে তাদের পরিচয় তুলে ধরা—এই লক্ষ্য নিয়েই “সাধারণ টিভি” তার যাত্রা অব্যাহত রাখবে।</i></p>
+        <p><i>আমাদের এই উদ্যোগ শুধু একটি প্ল্যাটফর্ম নয়; এটি এক আন্দোলন—নতুনদের জন্য, স্বপ্নবাজদের জন্য, এবং সঙ্গীতপ্রেমী প্রতিটি মানুষের জন্য।</i></p>
+    </div>
+
+    <center>
+        <p style="margin-top: 40px; color: #aaa;">আমাদের সাথে যুক্ত থাকুন সোশ্যাল মিডিয়ায়: <br> <strong style="color: #fff;">সাধারণ টিভি - ফেসবুক ও ইউটিউব</strong></p>
+        <a href="index.html" class="btn-home">🏠 মূল পাতায় ফিরে যান</a>
+    </center>
+</div>
+
+</body>
+</html>
