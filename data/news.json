@@ -708,19 +708,5 @@
       "reading_time": "১ মিনিট"
     },
     "sanityId": "c960e7d6-3793-4c6d-9cf1-9dcf2ebea6a5"
-  },
-  {
-    "id": 77,
-    "slug": "notun-token-diye-powershell-porikkhay-kono-error-chhara-shesh",
-    "title": "নতুন Token দিয়ে PowerShell পরীক্ষায় কোনো error ছাড়া শেষ হয়েছে (401 আসেনি), আর GitHub → Actions-এ নতুন রান এসেছে।",
-    "body": "নতুন Token দিয়ে PowerShell পরীক্ষায় কোনো error ছাড়া শেষ হয়েছে (401 আসেনি), আর GitHub → Actions-এ নতুন রান এসেছে।",
-    "image": "https://cdn.sanity.io/images/ivltg9o7/production/b62696af291e8c86afc00cf3e17d144d1fee5b6b-1672x941.png?w=1200&auto=format",
-    "category": "আন্তর্জাতিক",
-    "date": "১ ডিসেম্বর, ২০২৬",
-    "published": "2026-12-01",
-    "meta_information": {
-      "reading_time": "১ মিনিট"
-    },
-    "sanityId": "fc42655c-fd11-4597-acd3-934d66e6fbc9"
   }
 ]
