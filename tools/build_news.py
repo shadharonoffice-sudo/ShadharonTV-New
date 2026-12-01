@@ -317,9 +317,9 @@ def main():
                             'logo': {'@type': 'ImageObject', 'url': SITE + '/images/site/logo.webp'}}}
         if d:
             ld['datePublished'] = d
-        desc = e(excerpt(n.get('subtitle') or n.get('body')))
+        desc = e(excerpt(n.get('metaDescription') or n.get('subtitle') or n.get('body')))
         page = PAGE.format(
-            title=e(n.get('title')), desc=desc, url=url,
+            title=e(n.get('metaTitle') or n.get('title')), desc=desc, url=url,
             image=e(abs_img(n.get('image'))), ld=json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'),
             header=HEADER.format(R='../'), footer=FOOTER.format(R='../'), article=article_html(n, items))
         with open(os.path.join(OUT, f'{n["slug"]}.html'), 'w', encoding='utf-8') as f:
