@@ -4,7 +4,8 @@ import type {StructureResolver} from 'sanity/structure'
 const NOT_DRAFT = '!(_id in path("drafts.**"))'
 
 export const structure: StructureResolver = (S) =>
-  S.list()
+   S.list()
+    .id('root')
     .title('সংবাদ ব্যবস্থাপনা')
     .items([
       S.listItem()
