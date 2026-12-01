@@ -1,0 +1,47 @@
+# Sanity-তে সংবাদ Publish হলে এই কাজ চলে:
+# Sanity থেকে সংবাদ এনে news/ পেজ তৈরি করে main branch-এ commit করে, তারপর GitHub Pages আপডেট হয়।
+name: Sanity সংবাদ Build
+
+on:
+  repository_dispatch:
+    types: [sanity-publish]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: news-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: সংবাদ পেজ তৈরি
+        run: node scripts/build-news.mjs
+
+      - name: পরিবর্তন থাকলে commit ও push
+        run: |
+          git config user.name "shadharon-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A news data sitemap-news.xml
+          if git diff --cached --quiet; then
+            echo "কোনো পরিবর্তন নেই"
+          else
+            git commit -m "সংবাদ আপডেট (Sanity থেকে)"
+            git pull --rebase
+            git push
+          fi
+
+      - name: GitHub Pages build চালু করা
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
