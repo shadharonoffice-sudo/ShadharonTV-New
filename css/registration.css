@@ -176,6 +176,105 @@
             .about-summary-card { padding: 20px; }
             .hero{margin-top: 70px;}
         }
+/* =================================
+   REGISTRATION PAGE - MOBILE SPACING
+================================= */
+
+@media (max-width: 768px) {
+
+    /* Body */
+    body {
+        margin: 0;
+    }
+
+    /* Main Content */
+    main {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 8px 5px;
+    }
+
+    /* Main Registration Card */
+    .hero-card {
+        padding: 12px 10px;
+    }
+
+    /* Hero Title */
+    .hero-title {
+        margin-bottom: 10px;
+    }
+
+    /* Video Box */
+    .video-box {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /* Registration Status */
+    .reg-running-box {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /* Official Notice */
+    .official-notice-box {
+        padding: 12px 10px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /* Notice List */
+    .notice-list {
+        padding-left: 5px;
+        padding-right: 0;
+    }
+
+    .notice-list li {
+        margin-bottom: 8px;
+    }
+
+    /* Notice Footer */
+    .notice-footer {
+        padding: 10px 0;
+    }
+
+    /* Registration Button */
+    .btn-large {
+       
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin: 12px 0;
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+
+    /* About Section */
+    .about-summary-section {
+        padding: 10px 5px;
+    }
+
+    .about-summary-card {
+        padding: 12px 10px;
+    }
+
+    /* Social Section */
+    .social-section {
+        padding: 10px 5px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 15px 8px;
+    }
+
+}
+    
     
 /* শেয়ার্ড হেডারের জন্য টিকার ঠিক করা */
 .news-ticker{position:relative;z-index:1}
