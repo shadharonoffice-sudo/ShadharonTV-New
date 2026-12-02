@@ -42,7 +42,7 @@
     enabled: true,
 
     /* আপনার AdSense Publisher ID (ca-pub-...) */
-    client: 'ca-pub-2185209766718207',
+    client: 'ca-pub-3306466653903424',
 
     /* true = টেস্ট বিজ্ঞাপন। চালু অবস্থায় (লাইভ সাইটে) সবসময় false রাখুন */
     testMode: false,
