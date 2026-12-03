@@ -1,0 +1,45 @@
+# Sanity-তে সংবাদ Publish/Unpublish/Trash হলে:
+# ১) Sanity থেকে সংবাদ এনে data/news.json হালনাগাদ  ২) আপনার বর্তমান tools/build_news.py দিয়ে পেজ ও sitemap.xml তৈরি
+# ৩) main branch-এ commit → GitHub Pages আপডেট। হাতে চালাতে: Actions → Sanity সংবাদ Build → Run workflow
+name: Sanity সংবাদ Build
+
+on:
+  repository_dispatch:
+    types: [sanity-publish]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# pages.yml-এর সঙ্গে একই নাম: দুটো একসঙ্গে চললে একটার পর একটা চলবে, ফাইল নিয়ে গোলমাল হবে না
+concurrency:
+  group: build-news
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sanity থেকে সংবাদ আনা
+        run: python tools/sync_sanity.py
+
+      - name: সংবাদ পেজ ও sitemap বানানো
+        run: python tools/build_news.py
+
+      - name: পরিবর্তন থাকলে commit ও push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/news.json news sitemap.xml
+          if git diff --cached --quiet; then echo "কোনো বদল নেই"; exit 0; fi
+          git commit -m "Sanity থেকে সংবাদ আপডেট"
+          git pull --rebase origin main
+          git push origin main

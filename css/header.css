@@ -1,0 +1,46 @@
+/* সব পেজের হেডার, মেনু আর নিচের বার */
+.stv-top{position:fixed;top:0;left:0;right:0;z-index:100000;background:rgba(7,11,18,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.09);font-family:'Hind Siliguri',sans-serif;color:#e8eef7;line-height:1.5}
+.stv-top *,.stv-drawer *,.stv-bottom *{box-sizing:border-box;margin:0;padding:0;cursor:auto!important}
+.stv-top a,.stv-drawer a,.stv-bottom a{color:inherit;text-decoration:none}
+.stv-top button,.stv-drawer button,.stv-bottom button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.stv-top svg,.stv-drawer svg,.stv-bottom svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stv-wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+.stv-bar{display:flex;align-items:center;gap:10px;height:62px}
+.stv-brand{white-space:nowrap;display:flex;align-items:center;gap:10px;margin-right:auto;font:800 19px 'Poppins',sans-serif}
+.stv-brand img{width:40px;height:40px;border-radius:50%;border:2px solid #00e5ff;object-fit:cover}
+.stv-brand i{font-style:normal;color:#00e5ff}
+.stv-ib{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);flex:none}
+.stv-ib:hover{background:rgba(255,255,255,.16)}
+.stv-wa{background:#25d366!important;color:#04230f!important}
+.stv-tabs{display:flex;gap:10px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.stv-tabs::-webkit-scrollbar{display:none}
+.stv-tabs a{flex:none;padding:6px 20px;border-radius:50px;border:1px solid rgba(255,255,255,.1);background:#0f1724;font-weight:600;font-size:15px}
+.stv-tabs a:hover,.stv-tabs a.on{border-color:#00e5ff;color:#00e5ff}
+.stv-search{display:none;padding-bottom:12px}.stv-search.show{display:block}
+.stv-search input{width:100%;padding:11px 16px;border-radius:50px;border:1px solid rgba(255,255,255,.12);background:#0f1724;color:#e8eef7;font:inherit;outline:none}
+.stv-search input:focus{border-color:#00e5ff}
+.stv-drawer{position:fixed;inset:0;z-index:100001;visibility:hidden;font-family:'Hind Siliguri',sans-serif;color:#e8eef7}
+.stv-drawer.open{visibility:visible}
+.stv-bk{position:absolute;inset:0;background:rgba(0,0,0,.6);opacity:0;transition:.3s}
+.stv-drawer.open .stv-bk{opacity:1}
+.stv-drawer nav{position:absolute;right:0;top:0;bottom:0;width:min(320px,85%);background:#0b121e;padding:16px;transform:translateX(100%);transition:transform .3s;overflow:auto}
+.stv-drawer.open nav{transform:none}
+.stv-drawer nav a{display:flex;justify-content:space-between;padding:14px 6px;border-bottom:1px solid rgba(255,255,255,.09);font-weight:600}
+.stv-drawer nav a:hover{color:#00e5ff}
+.stv-x{margin:0 0 8px auto;display:grid}
+.stv-bottom{position:fixed;left:0;right:0;bottom:0;z-index:99999;height:64px;background:rgba(11,18,30,.96);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:space-around;padding:0 10px;color:#e8eef7}
+.stv-up{position:absolute;left:50%;top:-22px;transform:translateX(-50%);width:62px;height:30px;border-radius:30px 30px 0 0;background:#0b121e;border:1px solid rgba(255,255,255,.09);border-bottom:0;display:grid;place-items:center}
+.stv-gap{width:62px;flex:none}
+.stv-top a:focus-visible,.stv-top button:focus-visible,.stv-drawer a:focus-visible,.stv-bottom a:focus-visible,.stv-bottom button:focus-visible{outline:2px solid #00e5ff;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.stv-bk,.stv-drawer nav{transition:none}}
+@media(max-width:420px){.stv-brand{font-size:16px;gap:8px}.stv-bar{gap:8px}}
+/* কম্পিউটারে হেডার এক লাইনে: লোগো | মেনু বাটন | আইকন */
+@media(min-width:900px){
+.stv-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;min-height:64px}
+.stv-bar{display:contents}
+.stv-brand{order:1;margin-right:0}
+.stv-tabs{order:2;flex:1;justify-content:center;padding-bottom:0}
+.stv-bar>.stv-ib{order:3}
+.stv-bar>.stv-ib+.stv-ib{margin-left:-12px}
+.stv-search{order:4;flex-basis:100%;padding:0 0 12px}
+}
