@@ -1,42 +1,6 @@
 /* সংবাদ পোর্টাল: সংবাদ দেখানো, খোঁজা, লাইভ টিভি আর অ্যাডমিন প্যানেল */
 
-const TV_DATABASE = [
-    { name: "Ananda TV (1080p)", url: "https://bozztv.com/rongo/rongo-AnandaTV/index.m3u8" },
-    { name: "Ananda TV (720p)", url: "https://tvsen6.aynaott.com/anandatv/index.m3u8" },
-    { name: "ATN Music", url: "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8" },
-    { name: "ATN News HD", url: "https://bozztv.com/rongo/rongo-ATNNews/index.m3u8" },
-    { name: "ATN News (GP)", url: "https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/1706.m3u8" },
-    { name: "Boishakhi TV", url: "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8" },
-    { name: "BTV National HD", url: "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/1709.m3u8" },
-    { name: "BTV National (Gov)", url: "https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/355ba051-9a60-48aa-adcf-5a6c64da8c5c/355ba051-9a60-48aa-adcf-5a6c64da8c5c_3_playlist.m3u8" },
-    { name: "BTV National (720p)", url: "https://tvsen6.aynaott.com/btvhd/index.m3u8" },
-    { name: "BTV News", url: "https://tvsen6.aynaott.com/BTVNews/index.m3u8" },
-    { name: "BTV World HD", url: "https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/d96eb7f4-83c2-4472-9597-3568390a8ebf/d96eb7f4-83c2-4472-9597-3568390a8ebf_3_playlist.m3u8" },
-    { name: "BTV Chattogram", url: "https://bozztv.com/rongo/rongo-BTVChattagram/index.m3u8" },
-    { name: "Channel 24 HD", url: "https://bozztv.com/rongo/rongo-Channel24HD/index.m3u8" },
-    { name: "DBC News HD", url: "https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8" },
-    { name: "DBC News (720p)", url: "https://tvsen6.aynaott.com/dbcnews/index.m3u8" },
-    { name: "Desh TV HD", url: "https://bozztv.com/rongo/rongo-DeshTV/index.m3u8" },
-    { name: "Ekhon TV HD", url: "https://tplay.live/out/bangladesh/ekhontv.index.m3u8" },
-    { name: "Ekushey TV", url: "https://tvsen6.aynaott.com/etv/index.m3u8" },
-    { name: "Independent TV HD", url: "https://bozztv.com/rongo/rongo-IndependentTV/index.m3u8" },
-    { name: "Jamuna TV HD", url: "https://bozztv.com/rongo/rongo-JamunaTelevision/index.m3u8" },
-    { name: "T Sports HD", url: "https://tvsen7.aynaott.com/tsports-hd/index.m3u8" },
-    { name: "Gazi TV (GTV)", url: "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8" },
-    { name: "NTV BD HD", url: "https://owrcovcrpy.gpcdn.net/bpk-tv/1716/output/1716.m3u8" },
-    { name: "RTV HD", url: "https://bozztv.com/rongo/rongo-RTV/index.m3u8" },
-    { name: "Somoy TV HD", url: "https://bozztv.com/rongo/rongo-somoy/index.m3u8" },
-    { name: "Channel i HD", url: "https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8" },
-    { name: "Maasranga TV", url: "https://tvsen5.aynaott.com/maasrangatv/index.m3u8" },
-    { name: "Deepto TV", url: "https://tvsen5.aynaott.com/DeeptoTVHD/index.m3u8" },
-    { name: "Duronto TV", url: "https://tvsen5.aynaott.com/durontotv/index.m3u8" },
-    { name: "Bangla Vision", url: "https://tvsen5.aynaott.com/banglavision/index.m3u8" },
-    { name: "Ekattor TV HD", url: "https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/1705.m3u8" },
-    { name: "News 24 HD", url: "https://bozztv.com/rongo/rongo-News24HD/index.m3u8" },
-    { name: "Sangsad TV HD", url: "https://bozztv.com/rongo/rongo-SangsadTV/index.m3u8" },
-    { name: "Asian TV", url: "https://tvsen6.aynaott.com/asiantv/index.m3u8" },
-    { name: "Global TV", url: "https://tvsen6.aynaott.com/globaltvhd/index.m3u8" }
-];
+const TV_DATABASE = [];   // অন্য চ্যানেলের লিঙ্ক মুছে ফেলা হয়েছে
 
 const CONFIG = {
     USER: "shadharonoffice-sudo",
