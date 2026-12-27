@@ -17,9 +17,9 @@ function ph(n){var a=[];for(var i=0;i<n;i++)a.push({name:'NAME',desc:'Short Desc
 window.DATA = {
   /* উপরের স্লাইডার */
   hero: [
-    { title: 'Session 3', desc: 'গানে গানে সেরা এশিয়া সিজন ৩', img: 'images/hero/hero-gane-gane-1.png', link: 'https://shadharontv.com/registration.html' },
-    { title: 'আসছে গানে গানে সেরা এশিয়া সিজন 4!', desc: 'আয়োজনে: সাধারণ টিভি', img: 'images/hero/hero-gane-gane-2.png', link: 'https://shadharontv.com/registration.html' },
-    { title: 'Top Singers', desc: 'সেরা শিল্পীদের গান শুনুন।', img: 'images/hero/hero-gane-gane-3.png', link: 'https://shadharontv.com/registration.html' }
+    { title: ' এখনই রেজিস্ট্রেশন করুন Session 4', desc: '১০ জন বিজয়ী ১০ লাখ টাকা নগদ পুরস্কার', img: 'images/hero/hero-gane-gane-4.png', link: 'https://shadharontv.com/registration.html' },
+    { title: 'এখনই রেজিস্ট্রেশন করুন Session 4!', desc: 'আয়োজনে: সাধারণ টিভি', img: 'images/hero/hero-gane-gane-4.png', link: 'https://shadharontv.com/registration.html' },
+    { title: 'এখনই রেজিস্ট্রেশন করুন Session 4', desc: '১০ জন বিজয়ী ১০ লাখ টাকা নগদ পুরস্কার', img: 'images/hero/hero-gane-gane-4.png', link: 'https://shadharontv.com/registration.html' }
   ],
   /* type: 'video' = YouTube ভিডিও, 'playlist' = YouTube Playlist (কার্ডে চাপলে playlist.html পেজ খোলে), 'singer' = শিল্পী, 'audio' = গান */
   sections: [
